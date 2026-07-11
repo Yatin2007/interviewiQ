@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-white antialiased selection:bg-accent/30 selection:text-white font-sans;
+    color-scheme: dark;
+  }
+}
+
+@layer components {
+  .glass-panel {
+    @apply bg-card/80 backdrop-blur-xl border border-border shadow-2xl;
+  }
+  
+  .aurora-bg {
+    background: linear-gradient(-45deg, #09090b, #111827, #1e1b4b, #09090b);
+    background-size: 400% 400%;
+    @apply animate-aurora;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-accent to-highlight;
+  }
+}
